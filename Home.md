@@ -1,13 +1,10 @@
-Version 0.1 screenshot:
+UVNet SCADA (uvscada) is a collection of data acquisition and processing utilities.  Notable projects include:
+-cnc_microscope: microscope image acquisition software used to capture many of the high res images on siliconpr0n.org
+-gxs700: Dexis/Gendex open source USB dental x-ray sensor driver
+-bpm: BP Microsystems open source USB universal device programmer driver
+-ezlaze: Electro Scientific Industries (ESI) / New Wave Research (NWR) ezlaze open source RS-232 driver
+-CAMAC: misc Computer Automated Measurement And Control (CAMAC) drivers.  In particular GPIB support for the LeCroy 6010 Magic Controller (GPIB to CAMAC bridge)
+-HP / Agilent / Keysight E36 series power supply RS-232 and GPIB drivers
+-Digital Loggers Incorporated (DLI) Web Power Switch 7 (WPS7) driver
 
-![screenshot](https://lh6.googleusercontent.com/_MJhykioAWqo/TXXIPXMbDyI/AAAAAAAAAYQ/L3Fx46rknkg/s144/UVNet_temperature_monitor__0.1.png")
-
-Its crude, but maybe its that simple app you need.  What you'll need:
-* root access
-* smartctl
-* Python
-* PyQt4
-
-Run python main.py and hopefully it will run.  Maybe curses would have been better, but I've been trying to learn more Qt.
-
-If I can't parse the info out of smartctl, you'll get N/A.  While many hard drives can read this data no problem, some had to seek arond.  Maybe I can specify fewer parameters to query.  Additionally, hddtemp seems to be able to query temp for some devices (ex: the SSD in my laptop) that smartctl can't.  I don't know why, I didn't look into it.  I got lazy and didn't add support since my desktop, the computer I wanted this for, wasn't effected.
+There are also various snippets of half finished projects.  Some of these are half finished because they eventually made their way into the Linux kernel (ex: MU800).  I'm going to explore some non-kernel frameworks to contribute to instead, maybe gphoto2
