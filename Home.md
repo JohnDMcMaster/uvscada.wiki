@@ -7,7 +7,7 @@ UVNet SCADA (uvscada) is a collection of data acquisition and processing utiliti
 * CAMAC: misc Computer Automated Measurement And Control (CAMAC) drivers.  In particular GPIB support for the LeCroy 6010 Magic Controller (GPIB to CAMAC bridge)
 * HP / Agilent / Keysight E36 series power supply RS-232 and GPIB drivers
 * Digital Loggers Incorporated (DLI) Web Power Switch 7 (WPS7) driver
-* MYGeiger2 USB Geiger counter drive
+* MYGeiger2 USB Geiger counter driver
 
 Most of these are Python with select portions in C
 
